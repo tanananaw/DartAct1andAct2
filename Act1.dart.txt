@@ -1,0 +1,11 @@
+// ACTIVITY 1 - BARCEBAL302
+void main(){
+  String name = 'Alice';
+  print("Welcome, $name!");
+  
+  dynamic name1 = 'Alice';
+  name1 = 25;
+  print("Welcome, $name1!");
+}
+
+//We can use dynamic to get the integers or float to combine the string(letters) and the integers(numbers)
